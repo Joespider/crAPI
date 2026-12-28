@@ -7,7 +7,7 @@ import (
 
 func help() {
 	var Name string = "crAPI"
-	var Version string = "0.0.1"
+	var Version string = "0.0.2"
 
 	fmt.Println("Program: \""+Name+"\"")
 	fmt.Println("Version: "+Version)
@@ -41,8 +41,8 @@ func help() {
 	fmt.Println("Example 1: Create a static request/response")
 	fmt.Println("$ "+Name+" --port 44 --api POST --name auth --headers { key: value, key: value } --error { code: 700, message: \"success\" } --json { code: 200, message: \"success\" } --required { required_key: regex_value, required_key: regex_value }")
 	fmt.Println("")
-	fmt.Println("Example 2: Create a non-static request/response")
-	fmt.Println("$ "+Name+" --port 44 --api POST --name auth --headers { key: value, key: value, regex_key: regex_value } --error { regex_key: regex_value } --json { regex_key: regex_value } --required { required_key: regex_value, required_key: regex_value }")
+	fmt.Println("Example 2: Create a non-static request/response, where values are passed to the json using crAPI reserved/created variables, where the variable starts with \"cr\" and ends with ALL_CAPS (crVARIABLE)")
+	fmt.Println("$ "+Name+" --port 44 --api POST --name auth --headers { key: value, key: value, regex_key: regex_value } --error { crERROR_KEY: crERROR_CODE } --json { crSUCCESS_KEY: crSUCCESS_KEY } --required { required_key: regex_value, required_key: regex_value }")
 	fmt.Println("")
 	fmt.Println("Example 3: Create API rules, as shown above, inside of a json file")
 	fmt.Println("$ "+Name+" --rules /path/to/rules.json")
