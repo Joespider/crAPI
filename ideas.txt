@@ -1,0 +1,2 @@
+The idea behind this project: create quick and easy API calls from a cli/script
+crAPI can take the json (provided from --json, or json/yaml) and return a static json structure, or  with using reserved program variables (crCODE as an example for a code produced in crAPI) for dynamic responses.
