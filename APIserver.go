@@ -1,3 +1,4 @@
+//https://tutorialedge.net/golang/creating-restful-api-with-golang/
 package main
 
 import (
@@ -17,11 +18,12 @@ func handleHealth(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	http.HandleFunc("/health",handleHealth)
+	var port string = "8080"
+	var path string = "health"
 
-	var port string = ":8080"
-	fmt.Println("curl -X GET http://localhost:8080/health")
+	http.HandleFunc("/"+path,handleHealth)
+	fmt.Println("curl -X GET http://localhost:"+port+"/"+path)
 
-	log.Fatal(http.ListenAndServe(port,nil))
+	log.Fatal(http.ListenAndServe(":"+port,nil))
 }
 
