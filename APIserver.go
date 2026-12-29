@@ -1,4 +1,8 @@
 //https://tutorialedge.net/golang/creating-restful-api-with-golang/
+//https://go.dev/doc/tutorial/web-service-gin
+//https://tutorialedge.net/golang/go-rest-api-guide/
+//https://pkg.go.dev/net/http
+
 package main
 
 import (
